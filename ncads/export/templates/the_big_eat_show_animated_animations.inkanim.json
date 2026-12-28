@@ -1,0 +1,2561 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-21T20:54:25.8716231Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": ""
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "inkanimAnimationLibraryResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "sequences": [
+        {
+          "HandleId": "0",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "1",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "2",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.10000002,
+                          "Y": 1.10000002
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.70000005,
+                          "Y": 1.70000005
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "3",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "4",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.39999998,
+                          "Y": 1.39999998
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.48107433,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.10000002,
+                          "Y": 1.10000002
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "5",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.79145145,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "6",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.39999998,
+                          "Y": 1.39999998
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 5.99141312,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.39999998,
+                          "Y": 1.39999998
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "7",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "8",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "9",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": -50
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "10",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.51941586,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "11",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 50
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.39521313,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "12",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "13",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "14",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_4x3_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "15",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [2
+                  ]
+                }
+              },
+              {
+                "HandleId": "16",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "17",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "18",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "19",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "20",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0.455000013,
+                          "Y": 0.455000013
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "21",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "22",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.49198246,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0.455000013,
+                          "Y": 0.455000013
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "23",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.80235958,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "24",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 5.98767233,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "25",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "26",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "27",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": -100,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "28",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.53032398,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "29",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 200,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.40612125,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "30",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "31",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "32",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_3.3x1_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "33",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "34",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "35",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "36",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "37",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "38",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0.620000005,
+                          "Y": 0.620000005
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "39",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "40",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.48107433,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0.620000005,
+                          "Y": 0.620000005
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "41",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.79145145,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "42",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 5.98659086,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "43",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "44",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "45",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": -50
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "46",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.51941586,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "47",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 50
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.39521313,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "48",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "49",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "50",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_16x9_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "51",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "52",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "53",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "54",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "55",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "56",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0.455000013,
+                          "Y": 0.455000013
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "57",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "58",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.49198246,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0.455000013,
+                          "Y": 0.455000013
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "59",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.80235958,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "60",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 6.00435734,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "61",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "62",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "63",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": -100,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "64",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.53032398,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "65",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 200,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.40612125,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "66",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "67",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "68",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_21x9_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "69",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "70",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "71",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "72",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "73",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "74",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.5,
+                          "Y": 1.5
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "75",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "76",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.5,
+                          "Y": 1.5
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.48107433,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "77",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.79145145,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "78",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.5,
+                          "Y": 1.5
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 6.00740719,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.5,
+                          "Y": 1.5
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "79",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "80",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "81",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": -50
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "82",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.51941586,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "83",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 50
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.39521313,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "84",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "85",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "86",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_1x1_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "87",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "88",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "89",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "90",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "91",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "92",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.70000005,
+                          "Y": 1.70000005
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "93",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "94",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.39999998,
+                          "Y": 1.39999998
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.48107433,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "95",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.79145145,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "96",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.39999998,
+                          "Y": 1.39999998
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 5.99141312,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.39999998,
+                          "Y": 1.39999998
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "97",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "98",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "99",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": -50
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "100",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.51941586,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "101",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 50
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.39521313,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "102",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "103",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "104",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_4x3_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "105",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [2
+                  ]
+                }
+              },
+              {
+                "HandleId": "106",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "107",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "108",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "109",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "110",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0.569999993,
+                          "Y": 0.569999993
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "111",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "112",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.49198246,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0.569999993,
+                          "Y": 0.569999993
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "113",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.80235958,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "114",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 5.98767233,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "115",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "116",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "117",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": -100,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "118",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.53032398,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "119",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 200,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.40612125,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "120",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "121",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "122",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_3.3x1_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "123",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "124",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "125",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "126",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "127",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "128",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0.850000024,
+                          "Y": 0.850000024
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.10000002,
+                          "Y": 1.10000002
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "129",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "130",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.10000002,
+                          "Y": 1.10000002
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.48107433,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0.850000024,
+                          "Y": 0.850000024
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "131",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.79145145,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "132",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 5.98659086,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "133",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "134",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "135",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": -50
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "136",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.51941586,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "137",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 50
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.39521313,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "138",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "139",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "140",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_16x9_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "141",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "142",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "143",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "144",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "145",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "146",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0.569999993,
+                          "Y": 0.569999993
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "147",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "148",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.49198246,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0.569999993,
+                          "Y": 0.569999993
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "149",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.80235958,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "150",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 6.00435734,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "151",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "152",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "153",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": -100,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "154",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.53032398,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "155",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 200,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.40612125,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "156",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "157",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "158",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_21x9_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "159",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "160",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "161",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "HandleId": "162",
+          "Data": {
+            "$type": "inkanimSequence",
+            "definitions": [
+              {
+                "HandleId": "163",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "164",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.267432034,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.20000005,
+                          "Y": 1.20000005
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.70000005,
+                          "Y": 1.70000005
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "165",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.159999996,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.516631007,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "166",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.486031055,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.70000005,
+                          "Y": 1.70000005
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.48107433,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.20000005,
+                          "Y": 1.20000005
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "167",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.174102992,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.79145145,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "168",
+                      "Data": {
+                        "$type": "inkanimScaleInterpolator",
+                        "duration": 0.25,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 1.5,
+                          "Y": 1.5
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 6.00740719,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 1.5,
+                          "Y": 1.5
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "169",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [],
+                  "interpolators": [
+                    {
+                      "HandleId": "170",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 1,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": 0,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "171",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyOut",
+                        "interpolationType": "Quintic",
+                        "isAdditive": 0,
+                        "startDelay": 0.757165074,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": -50
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "172",
+                      "Data": {
+                        "$type": "inkanimTransparencyInterpolator",
+                        "duration": 0.25,
+                        "endValue": 0,
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Linear",
+                        "isAdditive": 0,
+                        "startDelay": 4.51941586,
+                        "startValue": 1,
+                        "useRelativeDuration": 0
+                      }
+                    },
+                    {
+                      "HandleId": "173",
+                      "Data": {
+                        "$type": "inkanimTranslationInterpolator",
+                        "duration": 0.375422001,
+                        "endValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 50
+                        },
+                        "interpolationDirection": "FromTo",
+                        "interpolationMode": "EasyIn",
+                        "interpolationType": "Back",
+                        "isAdditive": 0,
+                        "startDelay": 4.39521313,
+                        "startValue": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "useRelativeDuration": 0
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "HandleId": "174",
+                "Data": {
+                  "$type": "inkanimDefinition",
+                  "events": [
+                    {
+                      "HandleId": "175",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 2.35331917
+                      }
+                    },
+                    {
+                      "HandleId": "176",
+                      "Data": {
+                        "$type": "inkanimAdvertPauseEvent",
+                        "startTime": 5.46302223
+                      }
+                    }
+                  ],
+                  "interpolators": []
+                }
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "thebigeatshow_1x1_animation"
+            },
+            "targets": [
+              {
+                "HandleId": "177",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [1
+                  ]
+                }
+              },
+              {
+                "HandleId": "178",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": [0
+                  ]
+                }
+              },
+              {
+                "HandleId": "179",
+                "Data": {
+                  "$type": "inkanimSequenceTargetInfo",
+                  "path": []
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "EmbeddedFiles": []
+  }
+}

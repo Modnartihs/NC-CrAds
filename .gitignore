@@ -1,0 +1,8 @@
+__pycache__/
+/build/
+/dist/
+/.venv/
+*.spec
+ncads.ini
+ncads_erreur.log
+ncads_bibliotheque.json

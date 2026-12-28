@@ -1,0 +1,372 @@
+{
+ "Header": {
+  "WolvenKitVersion": "10.0.0-beta.1",
+  "WKitJsonVersion": "0.0.9",
+  "GameVersion": 2500,
+  "ExportedDateTime": "2026-10-31T20:53:17.5469100Z",
+  "DataType": "CR2W",
+  "ArchiveFileName": ""
+ },
+ "Data": {
+  "Nodes": [
+   {
+    "Node": {
+     "$type": "inkLinearWipeEffect",
+     "angle": -90,
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "LinearWipe_0"
+     },
+     "isEnabled": 1,
+     "transition": 1
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkGlitchEffect",
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "Glitch_0"
+     },
+     "intensity": 0,
+     "isEnabled": 1,
+     "offsetX": 0,
+     "offsetY": 0,
+     "sizeX": 583,
+     "sizeY": 1057
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkLightSweepEffect",
+     "angle": 90.0661774,
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "LightSweep_0"
+     },
+     "intensity": 0.954120994,
+     "isEnabled": 1,
+     "positionX": 45.8430977,
+     "positionY": 0.50256902,
+     "width": 0.216655001
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkBoxBlurEffect",
+     "blurDimension": "Horizontal",
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "BoxBlur_0"
+     },
+     "intensity": 23,
+     "isEnabled": 0,
+     "samples": 12
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkInnerGlowEffect",
+     "colorA": 255,
+     "colorB": 255,
+     "colorG": 255,
+     "colorR": 0,
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "None_0"
+     },
+     "isEnabled": 1,
+     "offsetX": 0,
+     "offsetY": -1.09020102
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkColorFillEffect",
+     "colorA": 0,
+     "colorB": 255,
+     "colorG": 255,
+     "colorR": 255,
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "None_0"
+     },
+     "isEnabled": 0,
+     "saturation": 1
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkColorCorrectionEffect",
+     "brightness": 2,
+     "contrast": 1,
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "ColorCorrection_0"
+     },
+     "isEnabled": 1,
+     "saturation": 1
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkCensorshipEffect",
+     "censorshipFlags": "Censor_OverSexualised",
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "Glitch_0"
+     },
+     "intensity": 2,
+     "isEnabled": 1,
+     "offsetX": 0,
+     "offsetY": 0,
+     "sizeX": 117,
+     "sizeY": 117
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkMaskEffect",
+     "angle": 0,
+     "effectName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "Mask_0"
+     },
+     "invert": 0,
+     "isEnabled": 1,
+     "opacity": 1
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkMaskWidget",
+     "affectsLayoutWhenHidden": 0,
+     "backendData": null,
+     "canSupportFocus": 0,
+     "dataSource": "TextureAtlas",
+     "dynamicTextureMask": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "None"
+     },
+     "effects": [],
+     "fitToContent": 0,
+     "invertMask": 0,
+     "isInteractive": 0,
+     "layout": {
+      "$type": "inkWidgetLayout",
+      "anchor": "TopLeft",
+      "anchorPoint": {
+       "$type": "Vector2",
+       "X": 0,
+       "Y": 0
+      },
+      "HAlign": "Fill",
+      "margin": {
+       "$type": "inkMargin",
+       "bottom": 0,
+       "left": 0,
+       "right": 0,
+       "top": 0
+      },
+      "padding": {
+       "$type": "inkMargin",
+       "bottom": 0,
+       "left": 0,
+       "right": 0,
+       "top": 0
+      },
+      "sizeCoefficient": 1,
+      "sizeRule": "Fixed",
+      "VAlign": "Fill"
+     },
+     "logicController": null,
+     "maskTransparency": 0,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "maska"
+     },
+     "opacity": 0.00999999978,
+     "parentWidget": null,
+     "propertyManager": null,
+     "renderTransform": {
+      "$type": "inkUITransform",
+      "rotation": 0,
+      "scale": {
+       "$type": "Vector2",
+       "X": 1,
+       "Y": 1
+      },
+      "shear": {
+       "$type": "Vector2",
+       "X": 0,
+       "Y": 0
+      },
+      "translation": {
+       "$type": "Vector2",
+       "X": 0,
+       "Y": 0
+      }
+     },
+     "renderTransformPivot": {
+      "$type": "Vector2",
+      "X": 0.5,
+      "Y": 0.5
+     },
+     "secondaryControllers": [],
+     "size": {
+      "$type": "Vector2",
+      "X": 768,
+      "Y": 1024
+     },
+     "state": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "Default"
+     },
+     "style": null,
+     "textureAtlas": {
+      "DepotPath": {
+       "$type": "ResourcePath",
+       "$storage": "string",
+       "$value": "engine\\ink\\atlas\\white_mask_atlas.inkatlas"
+      },
+      "Flags": "Soft"
+     },
+     "texturePart": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "full"
+     },
+     "tintColor": {
+      "$type": "HDRColor",
+      "Alpha": 1,
+      "Blue": 1,
+      "Green": 1,
+      "Red": 1
+     },
+     "userData": [],
+     "visible": 1
+    }
+   },
+   {
+    "Node": {
+     "$type": "inkVideoWidget",
+     "affectsLayoutWhenHidden": 0,
+     "backendData": null,
+     "canSupportFocus": 0,
+     "effects": [],
+     "fitToContent": 0,
+     "isInteractive": 0,
+     "isParallaxEnabled": 0,
+     "layout": {
+      "$type": "inkWidgetLayout",
+      "anchor": "TopLeft",
+      "anchorPoint": {
+       "$type": "Vector2",
+       "X": 0,
+       "Y": 0
+      },
+      "HAlign": "Fill",
+      "margin": {
+       "$type": "inkMargin",
+       "bottom": 0,
+       "left": 2349,
+       "right": 0,
+       "top": 535
+      },
+      "padding": {
+       "$type": "inkMargin",
+       "bottom": 0,
+       "left": 0,
+       "right": 0,
+       "top": 0
+      },
+      "sizeCoefficient": 1,
+      "sizeRule": "Fixed",
+      "VAlign": "Fill"
+     },
+     "logicController": null,
+     "loop": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "rtw"
+     },
+     "opacity": 1,
+     "overriddenPlayerName": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "None"
+     },
+     "parentWidget": null,
+     "prefetchVideo": 1,
+     "propertyManager": null,
+     "renderTransform": {
+      "$type": "inkUITransform",
+      "rotation": 0,
+      "scale": {
+       "$type": "Vector2",
+       "X": 1,
+       "Y": 1
+      },
+      "shear": {
+       "$type": "Vector2",
+       "X": 0,
+       "Y": 0
+      },
+      "translation": {
+       "$type": "Vector2",
+       "X": 0,
+       "Y": 0
+      }
+     },
+     "renderTransformPivot": {
+      "$type": "Vector2",
+      "X": 0.5,
+      "Y": 0.5
+     },
+     "secondaryControllers": [],
+     "size": {
+      "$type": "Vector2",
+      "X": 529,
+      "Y": 443
+     },
+     "state": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "Default"
+     },
+     "style": null,
+     "tintColor": {
+      "$type": "HDRColor",
+      "Alpha": 1,
+      "Blue": 1,
+      "Green": 1,
+      "Red": 1
+     },
+     "userData": [],
+     "videoResource": {
+      "DepotPath": {
+       "$type": "ResourcePath",
+       "$storage": "string",
+       "$value": "base\\movies\\misc\\loading_screens\\loading_screen_7_after_q110\\shot_02\\rtw_footage.bk2"
+      },
+      "Flags": "Soft"
+     },
+     "visible": 1
+    }
+   }
+  ]
+ }
+}

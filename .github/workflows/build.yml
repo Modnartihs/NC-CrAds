@@ -1,0 +1,40 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        run: python -m pip install --disable-pip-version-check -r requirements.txt -r requirements-build.txt
+
+      - name: Build and smoke test
+        run: python build.py --smoke
+
+      - name: Upload build
+        uses: actions/upload-artifact@v4
+        with:
+          name: NC_CrAds
+          path: dist/NC_CrAds_*.zip
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/NC_CrAds_*.zip --title "NC CrAds $GITHUB_REF_NAME" --notes "Built by GitHub Actions from this tag. Unzip and run NC CrAds/CrAds.exe."

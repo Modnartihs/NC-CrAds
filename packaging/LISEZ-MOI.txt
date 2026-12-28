@@ -1,0 +1,28 @@
+﻿NC CrAds 1.0.0 (Night City Creator Ads)
+=====================================
+
+FRANCAIS
+
+Creer des pubs animees pour les panneaux de Cyberpunk 2077, et les exporter pour WolvenKit.
+
+- Lancer : double-cliquer CrAds.exe. Rien a installer. Garder CrAds.exe et le dossier _internal
+  ensemble.
+- Reglages, journal d'erreurs et bibliotheque de prereglages sont enregistres a cote de CrAds.exe
+  (ou dans %APPDATA%\NC CrAds si ce dossier est en lecture seule).
+- Exporter : Fichier > Exporter, choisir le dossier d'un projet WolvenKit. La pub y est ecrite en
+  JSON : l'importer dans WolvenKit, puis packer le projet.
+- En jeu, une pub exportee demande TweakXL. Elle s'ajoute aux pubs du jeu sans en remplacer.
+- Langue : anglais par defaut ; le francais se choisit dans le menu Language.
+
+ENGLISH
+
+Create animated ads for Cyberpunk 2077 billboards and export them for WolvenKit.
+
+- Run: double-click CrAds.exe. Nothing to install. Keep CrAds.exe and the _internal folder
+  together.
+- Settings, error log and preset library are saved next to CrAds.exe (or in
+  %APPDATA%\NC CrAds if that folder is read-only).
+- Export: File > Export, pick the folder of a WolvenKit project. The ad is written there as JSON:
+  import it in WolvenKit, then pack the project.
+- In game, an exported ad needs TweakXL. It is added to the game's ads, it replaces none.
+- Language: English by default; French in the Language menu.
