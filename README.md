@@ -3,6 +3,10 @@
 A standalone Windows tool to create animated ads for the billboards and screens of
 Cyberpunk 2077, and export them as a ready-to-pack WolvenKit project.
 
+**[⬇ Download the latest version](https://github.com/Modnartihs/NC-CrAds/releases/latest)**:
+open the page, then click the `NC_CrAds_<version>.zip` file under *Assets*. Unzip it and run
+`NC CrAds/CrAds.exe`. Nothing to install.
+
 - Build an ad from your own images, in layers, for the game's ad formats (16:9, 21:9, 4:3,
   3.3:1, 1:1 and their portrait counterparts).
 - Animate each layer (fade, slide, zoom, rotation, color, shear, wipe, glitch, sweep, focus) on a
